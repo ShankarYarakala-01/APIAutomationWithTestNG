@@ -2,7 +2,7 @@
 <suite name="API Test Suite">
     <test name="Book API Tests">
         <classes>
-            <class name="tests.BookTest"/>
+            <class name="com.apiautomation.tests.BookTest"/>
         </classes>
     </test>
 </suite>
